@@ -1,0 +1,263 @@
+*{
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+.firm{
+     background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.50)),
+     url(./assets/background-image.png);
+     background-position:center;
+     background-repeat:no-repeat ;
+     background-size:cover;
+     width:900px;
+     height: 350px;
+     padding: 10px 15px 10px;
+
+}
+/* .pop{
+     align-content: center;
+     justify-items: center;
+} */
+
+
+.nav{
+     display: flex;
+     justify-content: space-between;
+}
+
+
+/* #two{
+     
+     color: white;
+     margin-left: 15px;
+
+} */
+
+
+
+.discover-paragraph{
+     font-size: 40px;
+     color: white;
+     margin-top: 50px;
+     font-weight: 800;
+     margin-left: 5px;
+
+}
+
+
+span{
+     color:yellow;
+}
+
+
+img{
+     background-color: aliceblue;
+     border-radius: 30px;
+     margin-top:5px;
+}
+
+.more{color: azure;
+     margin-top: 5px;
+     margin-left: 10px;
+     
+}.explore-paragraph{
+     color: white;
+     margin-top: 40px;
+     margin-left: 5px;
+}
+
+.world{
+     display: flex;
+     margin-top: 10px;
+     gap: 8px;
+}
+
+.lore{
+     font-size: 16px;
+     font-weight: 400;
+     color: white;
+     margin-top: 4px;
+}
+
+.arr{
+     width: 15px;
+     height: 15px;
+}
+
+
+
+.link{
+     margin-top: 10px;
+}
+.book-btn{
+     background: transparent;
+     color: orange;
+     border-radius: 20px;
+     border-color: orange;
+     margin-left: 10px;
+}
+
+
+
+
+.nav-link{
+     margin-left: 20px;
+     color: white;
+     text-decoration: none;
+     
+}
+
+.nav-link:hover{
+     border-bottom: 2px solid orange;
+     color: orange;
+     
+}
+
+.nav-lin{
+     color: orange;
+     text-decoration: none;
+     border-bottom: 2px solid orange;
+     
+}
+
+
+.explore-arrow{
+     background: linear-gradient( to right,yellow,brown);
+     border: none;
+     border-radius: 15px;
+     margin-top: 20px;
+     margin-left: 5px;
+     height: 30px;
+     font-size: x-small;
+     width: 150px;
+
+}
+.arrow{
+     background: transparent;
+     width: 15px;
+     justify-items: center;
+     align-items: center;
+}
+.type{
+     justify-items: center;
+     /* background-color: cadetblue; */
+     
+
+}
+.sage{
+     text-align: center;
+}
+.page{
+     color: orange;
+     font-size: small;
+     margin-top: 20px;
+}
+.cage{
+     font-weight: bold;
+}
+.done{
+     display: flex;
+     margin-top: 20px;
+     margin-bottom: 15px;
+}
+.bob{
+     height: 120px;
+     width: 170px;
+   background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.50)),
+   url(./assets/tower.jpg);
+   background-position: center;
+   background-size: cover;
+   border-radius: 10px;
+   padding: 10px;
+   color: white;
+   margin-right: 20px;
+
+}
+.paris{
+     display:flex;
+}    
+.pass{
+     margin-top: 30px;
+}
+.france{
+     height:20px;
+     background: transparent;
+    margin-top: 30px;
+
+}
+.bro{
+     font-size: x-small;
+}
+
+
+
+.top{
+     height: 120px;
+     width: 170px;
+   background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.50)),
+   url(./assets/burj\ khalifa.jpg);
+   background-position: center;
+   background-size: cover;
+   border-radius: 10px;
+   padding: 10px;
+   color: white;
+
+}
+.dubai{
+     display:flex;
+}    
+.cass{
+     margin-top: 30px;
+}
+.dub{
+     height:20px;
+     background: transparent;
+    margin-top: 30px;
+
+}
+.broa{
+     font-size: x-small;
+}
+
+
+
+.box{
+     height: 120px;
+     width: 170px;
+   background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.50)),
+   url(./assets/maldives.jpg);
+   background-position: center;
+   background-size: cover;
+   border-radius: 10px;
+   padding: 10px;
+   color: white;
+   margin-left: 30px;
+
+}
+.mal{
+     display:flex;
+}    
+.ask{
+     margin-top: 30px;
+}
+.mald{
+     height:20px;
+     background: transparent;
+    margin-top: 30px;
+
+}
+.bro{
+     font-size: x-small;
+}
+.marco{
+height: 11px;
+background: transparent;
+width: 20px;
+
+}
+.exp{
+     color: orange;
+     background: transparent;
+     border: none;
+     margin-top: 10px;
+}
